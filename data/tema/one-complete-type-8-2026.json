@@ -1,11 +1,11 @@
 {
   "totalFormulaCount": 17816,
-  "qualifiedCount": 7,
+  "qualifiedCount": 11,
   "qualifiedMethods": [
     {
-      "name": "平1码尾数＋平2码尾数不对称交替加1减2",
-      "family": "不对称交替",
-      "predictionNumber": 19,
+      "name": "平3码合数循环步长3",
+      "family": "循环步长",
+      "predictionNumber": 6,
       "recentStreak": 2,
       "hits": [
         false,
@@ -17,9 +17,65 @@
       ]
     },
     {
-      "name": "平1码合数＋平3码合数交替加减3",
+      "name": "特码尾数循环步长5",
+      "family": "循环步长",
+      "predictionNumber": 10,
+      "recentStreak": 2,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "最小平码加6",
+      "family": "加法",
+      "predictionNumber": 11,
+      "recentStreak": 2,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "最小平码三期交替加减6",
+      "family": "三期交替加减",
+      "predictionNumber": -1,
+      "recentStreak": 2,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "平1码合数＋平2码合数减7",
+      "family": "减法",
+      "predictionNumber": 7,
+      "recentStreak": 2,
+      "hits": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "平1码尾数＋平5码尾数交替加减1",
       "family": "交替加减",
-      "predictionNumber": 22,
+      "predictionNumber": 7,
       "recentStreak": 2,
       "hits": [
         false,
@@ -31,8 +87,8 @@
       ]
     },
     {
-      "name": "平1码＋平4码除7取整",
-      "family": "除法取整",
+      "name": "平1码尾数＋平5码尾数双期交替加减1",
+      "family": "双期交替加减",
       "predictionNumber": 9,
       "recentStreak": 2,
       "hits": [
@@ -45,9 +101,9 @@
       ]
     },
     {
-      "name": "平1码合数＋平5码合数不对称交替加5减6",
-      "family": "不对称交替",
-      "predictionNumber": 24,
+      "name": "平1码合数＋平6码合数减4",
+      "family": "减法",
+      "predictionNumber": 4,
       "recentStreak": 2,
       "hits": [
         false,
@@ -59,8 +115,8 @@
       ]
     },
     {
-      "name": "平4码合数＋平5码合数交替加减5",
-      "family": "交替加减",
+      "name": "平2码尾数＋平5码尾数加1",
+      "family": "加法",
       "predictionNumber": 13,
       "recentStreak": 2,
       "hits": [
@@ -73,9 +129,9 @@
       ]
     },
     {
-      "name": "平5码合数＋平6码合数不对称交替加1减2",
-      "family": "不对称交替",
-      "predictionNumber": 13,
+      "name": "平2码尾数＋平5码尾数三期交替加减1",
+      "family": "三期交替加减",
+      "predictionNumber": 11,
       "recentStreak": 2,
       "hits": [
         false,
@@ -87,7 +143,7 @@
       ]
     },
     {
-      "name": "平5码合数＋特码合数循环步长1",
+      "name": "平2码尾数＋平6码尾数循环步长1",
       "family": "循环步长",
       "predictionNumber": 10,
       "recentStreak": 2,

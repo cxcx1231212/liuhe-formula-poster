@@ -1,218 +1,59 @@
 {
   "lotteryType": 8,
   "year": 2026,
-  "currentPeriod": 343,
-  "nextPeriod": 344,
-  "publishedCount": 9,
+  "currentPeriod": 344,
+  "nextPeriod": 345,
+  "publishedCount": 15,
   "publishedMethods": [
     {
-      "family": "单码双期交替加减",
+      "family": "固定循环步长",
       "category": "总分综合",
-      "name": "平5码固定双期交替加减8",
+      "name": "平3码固定循环步长3",
       "recentStreak": 1,
-      "recent30Rate": 0.06666666666666667,
-      "totalRate": 0.02046783625730994,
-      "predictionNumber": 24,
+      "recent30Rate": 0.1,
+      "totalRate": 0.023323615160349854,
+      "predictionNumber": 43,
       "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 13,
-          "targetNumber": 13,
-          "hit": true
-        },
         {
           "sourcePeriod": 338,
           "targetPeriod": 339,
-          "resultNumber": 29,
+          "resultNumber": 48,
           "targetNumber": 28,
           "hit": false
         },
         {
           "sourcePeriod": 339,
           "targetPeriod": 340,
-          "resultNumber": -6,
+          "resultNumber": 25,
           "targetNumber": 30,
           "hit": false
         },
         {
           "sourcePeriod": 340,
           "targetPeriod": 341,
-          "resultNumber": 37,
+          "resultNumber": 45,
           "targetNumber": 36,
           "hit": false
         },
         {
           "sourcePeriod": 341,
           "targetPeriod": 342,
-          "resultNumber": 30,
+          "resultNumber": 46,
           "targetNumber": 42,
           "hit": false
         },
         {
           "sourcePeriod": 342,
           "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "单码固定加减",
-      "category": "单码加减",
-      "name": "平5码固定加8",
-      "recentStreak": 1,
-      "recent30Rate": 0.06666666666666667,
-      "totalRate": 0.014619883040935672,
-      "predictionNumber": 40,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 13,
-          "targetNumber": 13,
-          "hit": true
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 29,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
-          "resultNumber": 10,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 53,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 30,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "单码固定加减",
-      "category": "单码加减",
-      "name": "平1码固定减8",
-      "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.029239766081871343,
-      "predictionNumber": -4,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 0,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 31,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
-          "resultNumber": -5,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 24,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 8,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "单码三期交替加减",
-      "category": "总分综合",
-      "name": "平1码固定三期交替加减8",
-      "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.029239766081871343,
-      "predictionNumber": 12,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 16,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 47,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
           "resultNumber": 11,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 24,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 8,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
           "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
           "hit": true
         }
       ]
@@ -220,242 +61,288 @@
     {
       "family": "单码交替加减",
       "category": "总分综合",
-      "name": "平1码固定交替加减8",
+      "name": "平3码固定交替加减3",
       "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.02631578947368421,
-      "predictionNumber": 12,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 16,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 31,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
-          "resultNumber": 11,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 24,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 24,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "单码交替加减",
-      "category": "总分综合",
-      "name": "特码码固定交替加减1",
-      "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.02046783625730994,
-      "predictionNumber": 42,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 3,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 12,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
-          "resultNumber": 29,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 29,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 37,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "单码三期交替加减",
-      "category": "总分综合",
-      "name": "特码码固定三期交替加减1",
-      "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.02046783625730994,
-      "predictionNumber": 42,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 3,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 14,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
-          "resultNumber": 29,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 29,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 35,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "单码固定加减",
-      "category": "单码加减",
-      "name": "特码码固定减1",
-      "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.017543859649122806,
-      "predictionNumber": 40,
-      "history": [
-        {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 1,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 338,
-          "targetPeriod": 339,
-          "resultNumber": 12,
-          "targetNumber": 28,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 339,
-          "targetPeriod": 340,
-          "resultNumber": 27,
-          "targetNumber": 30,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 340,
-          "targetPeriod": 341,
-          "resultNumber": 29,
-          "targetNumber": 36,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 341,
-          "targetPeriod": 342,
-          "resultNumber": 35,
-          "targetNumber": 42,
-          "hit": false
-        },
-        {
-          "sourcePeriod": 342,
-          "targetPeriod": 343,
-          "resultNumber": 41,
-          "targetNumber": 41,
-          "hit": true
-        }
-      ]
-    },
-    {
-      "family": "两码相加",
-      "category": "两码组合",
-      "name": "平4码＋平6码",
-      "recentStreak": 1,
-      "recent30Rate": 0.03333333333333333,
-      "totalRate": 0.014619883040935672,
+      "recent30Rate": 0.06666666666666667,
+      "totalRate": 0.026239067055393587,
       "predictionNumber": 34,
       "history": [
         {
-          "sourcePeriod": 337,
-          "targetPeriod": 338,
-          "resultNumber": 62,
-          "targetNumber": 13,
-          "hit": false
-        },
-        {
           "sourcePeriod": 338,
           "targetPeriod": 339,
-          "resultNumber": 18,
+          "resultNumber": 39,
           "targetNumber": 28,
           "hit": false
         },
         {
           "sourcePeriod": 339,
           "targetPeriod": 340,
-          "resultNumber": 50,
+          "resultNumber": 19,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 39,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 43,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": -1,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码固定加减",
+      "category": "单码加减",
+      "name": "平3码固定加3",
+      "recentStreak": 1,
+      "recent30Rate": 0.06666666666666667,
+      "totalRate": 0.023323615160349854,
+      "predictionNumber": 40,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 45,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 19,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 45,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 43,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 5,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "固定不对称交替",
+      "category": "总分综合",
+      "name": "平3码固定不对称交替加3减4",
+      "recentStreak": 1,
+      "recent30Rate": 0.06666666666666667,
+      "totalRate": 0.023323615160349854,
+      "predictionNumber": 33,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 38,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 19,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 38,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 43,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": -2,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码三期交替加减",
+      "category": "总分综合",
+      "name": "平3码固定三期交替加减3",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.029154518950437316,
+      "predictionNumber": 40,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 45,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 19,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 39,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 37,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": -1,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "固定循环步长",
+      "category": "总分综合",
+      "name": "特码码固定循环步长4",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.026239067055393587,
+      "predictionNumber": 53,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 21,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 40,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 34,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 44,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 54,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码三期交替加减",
+      "category": "总分综合",
+      "name": "平5码固定三期交替加减13",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.023323615160349854,
+      "predictionNumber": 29,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 34,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 15,
           "targetNumber": 30,
           "hit": false
         },
@@ -469,27 +356,458 @@
         {
           "sourcePeriod": 341,
           "targetPeriod": 342,
-          "resultNumber": 78,
+          "resultNumber": 9,
           "targetNumber": 42,
           "hit": false
         },
         {
           "sourcePeriod": 342,
           "targetPeriod": 343,
-          "resultNumber": 41,
+          "resultNumber": 20,
           "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码固定加减",
+      "category": "单码加减",
+      "name": "平5码固定加13",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.01749271137026239,
+      "predictionNumber": 29,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 34,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 15,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 58,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 35,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 46,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码交替加减",
+      "category": "总分综合",
+      "name": "平5码固定交替加减13",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.01749271137026239,
+      "predictionNumber": 3,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 8,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 15,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 32,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 35,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 20,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码固定加减",
+      "category": "单码加减",
+      "name": "特码码固定加4",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.014577259475218658,
+      "predictionNumber": 49,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 17,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 32,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 34,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 40,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 46,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "两码相加",
+      "category": "两码组合",
+      "name": "平1码＋特码码",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.011661807580174927,
+      "predictionNumber": 79,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 52,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 31,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 62,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 52,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 91,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "极值号码",
+      "category": "总分综合",
+      "name": "最大平码加3",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.011661807580174927,
+      "predictionNumber": 47,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 45,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 44,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 48,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 47,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 52,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码交替加减",
+      "category": "总分综合",
+      "name": "特码码固定交替加减4",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.0058309037900874635,
+      "predictionNumber": 41,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 9,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 32,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 26,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 40,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 38,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "单码三期交替加减",
+      "category": "总分综合",
+      "name": "特码码固定三期交替加减4",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.0029154518950437317,
+      "predictionNumber": 49,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 17,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 32,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 26,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 32,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 38,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "family": "固定不对称交替",
+      "category": "总分综合",
+      "name": "特码码固定不对称交替加4减5",
+      "recentStreak": 1,
+      "recent30Rate": 0.03333333333333333,
+      "totalRate": 0.0029154518950437317,
+      "predictionNumber": 40,
+      "history": [
+        {
+          "sourcePeriod": 338,
+          "targetPeriod": 339,
+          "resultNumber": 8,
+          "targetNumber": 28,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 339,
+          "targetPeriod": 340,
+          "resultNumber": 32,
+          "targetNumber": 30,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 340,
+          "targetPeriod": 341,
+          "resultNumber": 25,
+          "targetNumber": 36,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 341,
+          "targetPeriod": 342,
+          "resultNumber": 40,
+          "targetNumber": 42,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 342,
+          "targetPeriod": 343,
+          "resultNumber": 37,
+          "targetNumber": 41,
+          "hit": false
+        },
+        {
+          "sourcePeriod": 343,
+          "targetPeriod": 344,
+          "resultNumber": 45,
+          "targetNumber": 45,
           "hit": true
         }
       ]
     }
   ],
   "rawCombinationCounts": {
-    "1": 9,
-    "3": 23475699,
-    "8": 423989475887668402080,
-    "10": 23834662837723636741790928,
-    "18": 2983742285857656514437773240627635781789040
+    "1": 15,
+    "3": 38824530,
+    "8": 658447435842827061360,
+    "10": 35485414131785974744740570,
+    "18": 3418782244840189230210034299569471835320280
   },
-  "lastVerifiedPeriod": 343,
-  "lastVerifiedSpecialNumber": 41
+  "lastVerifiedPeriod": 344,
+  "lastVerifiedSpecialNumber": 45
 }

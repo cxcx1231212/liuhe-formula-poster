@@ -1,0 +1,630 @@
+{
+  "lotteryType": 5,
+  "year": 2026,
+  "recordCount": 365,
+  "currentPeriod": 365,
+  "nextPeriod": 366,
+  "minimumStreak": 3,
+  "candidateCount": 6,
+  "methods": [
+    {
+      "position": 5,
+      "positionName": "平5码",
+      "mode": "固定",
+      "parameter": 1,
+      "formulaName": "平5码生肖固定加法",
+      "currentPeriod": 365,
+      "nextPeriod": 366,
+      "sourceNumber": 42,
+      "sourceAnimal": "牛",
+      "nextAdd": 1,
+      "predictionNumber": 43,
+      "predictionAnimal": "鼠",
+      "recentStreak": 6,
+      "recent30Rate": 0.4667,
+      "totalRate": 0.4533,
+      "history": [
+        {
+          "sourcePeriod": 359,
+          "targetPeriod": 360,
+          "sourcePosition": 5,
+          "sourceNumber": 25,
+          "sourceAnimal": "马",
+          "add": 1,
+          "resultNumber": 26,
+          "resultAnimal": "蛇",
+          "hit": true,
+          "targetPositions": [
+            4
+          ],
+          "targetNumbers": [
+            "14"
+          ]
+        },
+        {
+          "sourcePeriod": 360,
+          "targetPeriod": 361,
+          "sourcePosition": 5,
+          "sourceNumber": 18,
+          "sourceAnimal": "牛",
+          "add": 1,
+          "resultNumber": 19,
+          "resultAnimal": "鼠",
+          "hit": true,
+          "targetPositions": [
+            2
+          ],
+          "targetNumbers": [
+            "31"
+          ]
+        },
+        {
+          "sourcePeriod": 361,
+          "targetPeriod": 362,
+          "sourcePosition": 5,
+          "sourceNumber": 17,
+          "sourceAnimal": "虎",
+          "add": 1,
+          "resultNumber": 18,
+          "resultAnimal": "牛",
+          "hit": true,
+          "targetPositions": [
+            4
+          ],
+          "targetNumbers": [
+            "42"
+          ]
+        },
+        {
+          "sourcePeriod": 362,
+          "targetPeriod": 363,
+          "sourcePosition": 5,
+          "sourceNumber": 3,
+          "sourceAnimal": "龙",
+          "add": 1,
+          "resultNumber": 4,
+          "resultAnimal": "兔",
+          "hit": true,
+          "targetPositions": [
+            2
+          ],
+          "targetNumbers": [
+            "40"
+          ]
+        },
+        {
+          "sourcePeriod": 363,
+          "targetPeriod": 364,
+          "sourcePosition": 5,
+          "sourceNumber": 1,
+          "sourceAnimal": "马",
+          "add": 1,
+          "resultNumber": 2,
+          "resultAnimal": "蛇",
+          "hit": true,
+          "targetPositions": [
+            3
+          ],
+          "targetNumbers": [
+            "14"
+          ]
+        },
+        {
+          "sourcePeriod": 364,
+          "targetPeriod": 365,
+          "sourcePosition": 5,
+          "sourceNumber": 5,
+          "sourceAnimal": "虎",
+          "add": 1,
+          "resultNumber": 6,
+          "resultAnimal": "牛",
+          "hit": true,
+          "targetPositions": [
+            5
+          ],
+          "targetNumbers": [
+            "42"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 1,
+      "positionName": "平1码",
+      "mode": "固定",
+      "parameter": 5,
+      "formulaName": "平1码生肖固定加法",
+      "currentPeriod": 365,
+      "nextPeriod": 366,
+      "sourceNumber": 38,
+      "sourceAnimal": "蛇",
+      "nextAdd": 5,
+      "predictionNumber": 43,
+      "predictionAnimal": "鼠",
+      "recentStreak": 5,
+      "recent30Rate": 0.5333,
+      "totalRate": 0.5165,
+      "history": [
+        {
+          "sourcePeriod": 360,
+          "targetPeriod": 361,
+          "sourcePosition": 1,
+          "sourceNumber": 7,
+          "sourceAnimal": "鼠",
+          "add": 5,
+          "resultNumber": 12,
+          "resultAnimal": "羊",
+          "hit": true,
+          "targetPositions": [
+            3,
+            6
+          ],
+          "targetNumbers": [
+            "24",
+            "12"
+          ]
+        },
+        {
+          "sourcePeriod": 361,
+          "targetPeriod": 362,
+          "sourcePosition": 1,
+          "sourceNumber": 5,
+          "sourceAnimal": "虎",
+          "add": 5,
+          "resultNumber": 10,
+          "resultAnimal": "鸡",
+          "hit": true,
+          "targetPositions": [
+            2
+          ],
+          "targetNumbers": [
+            "22"
+          ]
+        },
+        {
+          "sourcePeriod": 362,
+          "targetPeriod": 363,
+          "sourcePosition": 1,
+          "sourceNumber": 11,
+          "sourceAnimal": "猴",
+          "add": 5,
+          "resultNumber": 16,
+          "resultAnimal": "兔",
+          "hit": true,
+          "targetPositions": [
+            2
+          ],
+          "targetNumbers": [
+            "40"
+          ]
+        },
+        {
+          "sourcePeriod": 363,
+          "targetPeriod": 364,
+          "sourcePosition": 1,
+          "sourceNumber": 37,
+          "sourceAnimal": "马",
+          "add": 5,
+          "resultNumber": 42,
+          "resultAnimal": "牛",
+          "hit": true,
+          "targetPositions": [
+            7
+          ],
+          "targetNumbers": [
+            "42"
+          ]
+        },
+        {
+          "sourcePeriod": 364,
+          "targetPeriod": 365,
+          "sourcePosition": 1,
+          "sourceNumber": 25,
+          "sourceAnimal": "马",
+          "add": 5,
+          "resultNumber": 30,
+          "resultAnimal": "牛",
+          "hit": true,
+          "targetPositions": [
+            5
+          ],
+          "targetNumbers": [
+            "42"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "positionName": "平2码",
+      "mode": "固定减",
+      "parameter": 3,
+      "formulaName": "平2码生肖固定减法",
+      "currentPeriod": 365,
+      "nextPeriod": 366,
+      "sourceNumber": 7,
+      "sourceAnimal": "鼠",
+      "nextAdd": -3,
+      "predictionNumber": 4,
+      "predictionAnimal": "兔",
+      "recentStreak": 4,
+      "recent30Rate": 0.5,
+      "totalRate": 0.4588,
+      "history": [
+        {
+          "sourcePeriod": 360,
+          "targetPeriod": 361,
+          "sourcePosition": 2,
+          "sourceNumber": 13,
+          "sourceAnimal": "马",
+          "add": -3,
+          "resultNumber": 10,
+          "resultAnimal": "鸡",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 361,
+          "targetPeriod": 362,
+          "sourcePosition": 2,
+          "sourceNumber": 31,
+          "sourceAnimal": "鼠",
+          "add": -3,
+          "resultNumber": 28,
+          "resultAnimal": "兔",
+          "hit": true,
+          "targetPositions": [
+            6
+          ],
+          "targetNumbers": [
+            "16"
+          ]
+        },
+        {
+          "sourcePeriod": 362,
+          "targetPeriod": 363,
+          "sourcePosition": 2,
+          "sourceNumber": 22,
+          "sourceAnimal": "鸡",
+          "add": -3,
+          "resultNumber": 19,
+          "resultAnimal": "鼠",
+          "hit": true,
+          "targetPositions": [
+            7
+          ],
+          "targetNumbers": [
+            "07"
+          ]
+        },
+        {
+          "sourcePeriod": 363,
+          "targetPeriod": 364,
+          "sourcePosition": 2,
+          "sourceNumber": 40,
+          "sourceAnimal": "兔",
+          "add": -3,
+          "resultNumber": 37,
+          "resultAnimal": "马",
+          "hit": true,
+          "targetPositions": [
+            1
+          ],
+          "targetNumbers": [
+            "25"
+          ]
+        },
+        {
+          "sourcePeriod": 364,
+          "targetPeriod": 365,
+          "sourcePosition": 2,
+          "sourceNumber": 41,
+          "sourceAnimal": "虎",
+          "add": -3,
+          "resultNumber": 38,
+          "resultAnimal": "蛇",
+          "hit": true,
+          "targetPositions": [
+            1
+          ],
+          "targetNumbers": [
+            "38"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "positionName": "平6码",
+      "mode": "固定减",
+      "parameter": 0,
+      "formulaName": "平6码生肖固定减法",
+      "currentPeriod": 365,
+      "nextPeriod": 366,
+      "sourceNumber": 36,
+      "sourceAnimal": "羊",
+      "nextAdd": 0,
+      "predictionNumber": 36,
+      "predictionAnimal": "羊",
+      "recentStreak": 3,
+      "recent30Rate": 0.5333,
+      "totalRate": 0.4808,
+      "history": [
+        {
+          "sourcePeriod": 360,
+          "targetPeriod": 361,
+          "sourcePosition": 6,
+          "sourceNumber": 11,
+          "sourceAnimal": "猴",
+          "add": 0,
+          "resultNumber": 11,
+          "resultAnimal": "猴",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 361,
+          "targetPeriod": 362,
+          "sourcePosition": 6,
+          "sourceNumber": 12,
+          "sourceAnimal": "羊",
+          "add": 0,
+          "resultNumber": 12,
+          "resultAnimal": "羊",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 362,
+          "targetPeriod": 363,
+          "sourcePosition": 6,
+          "sourceNumber": 16,
+          "sourceAnimal": "兔",
+          "add": 0,
+          "resultNumber": 16,
+          "resultAnimal": "兔",
+          "hit": true,
+          "targetPositions": [
+            2
+          ],
+          "targetNumbers": [
+            "40"
+          ]
+        },
+        {
+          "sourcePeriod": 363,
+          "targetPeriod": 364,
+          "sourcePosition": 6,
+          "sourceNumber": 9,
+          "sourceAnimal": "狗",
+          "add": 0,
+          "resultNumber": 9,
+          "resultAnimal": "狗",
+          "hit": true,
+          "targetPositions": [
+            4
+          ],
+          "targetNumbers": [
+            "45"
+          ]
+        },
+        {
+          "sourcePeriod": 364,
+          "targetPeriod": 365,
+          "sourcePosition": 6,
+          "sourceNumber": 17,
+          "sourceAnimal": "虎",
+          "add": 0,
+          "resultNumber": 17,
+          "resultAnimal": "虎",
+          "hit": true,
+          "targetPositions": [
+            7
+          ],
+          "targetNumbers": [
+            "41"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "positionName": "平6码",
+      "mode": "固定减",
+      "parameter": 3,
+      "formulaName": "平6码生肖固定减法",
+      "currentPeriod": 365,
+      "nextPeriod": 366,
+      "sourceNumber": 36,
+      "sourceAnimal": "羊",
+      "nextAdd": -3,
+      "predictionNumber": 33,
+      "predictionAnimal": "狗",
+      "recentStreak": 3,
+      "recent30Rate": 0.5,
+      "totalRate": 0.456,
+      "history": [
+        {
+          "sourcePeriod": 360,
+          "targetPeriod": 361,
+          "sourcePosition": 6,
+          "sourceNumber": 11,
+          "sourceAnimal": "猴",
+          "add": -3,
+          "resultNumber": 8,
+          "resultAnimal": "猪",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 361,
+          "targetPeriod": 362,
+          "sourcePosition": 6,
+          "sourceNumber": 12,
+          "sourceAnimal": "羊",
+          "add": -3,
+          "resultNumber": 9,
+          "resultAnimal": "狗",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 362,
+          "targetPeriod": 363,
+          "sourcePosition": 6,
+          "sourceNumber": 16,
+          "sourceAnimal": "兔",
+          "add": -3,
+          "resultNumber": 13,
+          "resultAnimal": "马",
+          "hit": true,
+          "targetPositions": [
+            1,
+            4,
+            5
+          ],
+          "targetNumbers": [
+            "37",
+            "25",
+            "01"
+          ]
+        },
+        {
+          "sourcePeriod": 363,
+          "targetPeriod": 364,
+          "sourcePosition": 6,
+          "sourceNumber": 9,
+          "sourceAnimal": "狗",
+          "add": -3,
+          "resultNumber": 6,
+          "resultAnimal": "牛",
+          "hit": true,
+          "targetPositions": [
+            7
+          ],
+          "targetNumbers": [
+            "42"
+          ]
+        },
+        {
+          "sourcePeriod": 364,
+          "targetPeriod": 365,
+          "sourcePosition": 6,
+          "sourceNumber": 17,
+          "sourceAnimal": "虎",
+          "add": -3,
+          "resultNumber": 14,
+          "resultAnimal": "蛇",
+          "hit": true,
+          "targetPositions": [
+            1
+          ],
+          "targetNumbers": [
+            "38"
+          ]
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "positionName": "特码",
+      "mode": "固定",
+      "parameter": 6,
+      "formulaName": "特码生肖固定加法",
+      "currentPeriod": 365,
+      "nextPeriod": 366,
+      "sourceNumber": 41,
+      "sourceAnimal": "虎",
+      "nextAdd": 6,
+      "predictionNumber": 47,
+      "predictionAnimal": "猴",
+      "recentStreak": 3,
+      "recent30Rate": 0.3333,
+      "totalRate": 0.478,
+      "history": [
+        {
+          "sourcePeriod": 360,
+          "targetPeriod": 361,
+          "sourcePosition": 7,
+          "sourceNumber": 17,
+          "sourceAnimal": "虎",
+          "add": 6,
+          "resultNumber": 23,
+          "resultAnimal": "猴",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 361,
+          "targetPeriod": 362,
+          "sourcePosition": 7,
+          "sourceNumber": 30,
+          "sourceAnimal": "牛",
+          "add": 6,
+          "resultNumber": 36,
+          "resultAnimal": "羊",
+          "hit": false,
+          "targetPositions": [],
+          "targetNumbers": []
+        },
+        {
+          "sourcePeriod": 362,
+          "targetPeriod": 363,
+          "sourcePosition": 7,
+          "sourceNumber": 49,
+          "sourceAnimal": "马",
+          "add": 6,
+          "resultNumber": 55,
+          "resultAnimal": "鼠",
+          "hit": true,
+          "targetPositions": [
+            7
+          ],
+          "targetNumbers": [
+            "07"
+          ]
+        },
+        {
+          "sourcePeriod": 363,
+          "targetPeriod": 364,
+          "sourcePosition": 7,
+          "sourceNumber": 7,
+          "sourceAnimal": "鼠",
+          "add": 6,
+          "resultNumber": 13,
+          "resultAnimal": "马",
+          "hit": true,
+          "targetPositions": [
+            1
+          ],
+          "targetNumbers": [
+            "25"
+          ]
+        },
+        {
+          "sourcePeriod": 364,
+          "targetPeriod": 365,
+          "sourcePosition": 7,
+          "sourceNumber": 42,
+          "sourceAnimal": "牛",
+          "add": 6,
+          "resultNumber": 48,
+          "resultAnimal": "羊",
+          "hit": true,
+          "targetPositions": [
+            6
+          ],
+          "targetNumbers": [
+            "36"
+          ]
+        }
+      ]
+    }
+  ]
+}
